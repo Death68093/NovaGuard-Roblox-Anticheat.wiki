@@ -2,14 +2,14 @@
 
 ## Table of Contents
 
-1. [[Config Basics](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#config-basics)](#config-basics)
-2. [[Editing Settings](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#editing-settings)](#editing-settings)
-3. [[Thresholds](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#thresholds)](#thresholds)
-4. [[Admins & Whitelists](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#admins--whitelists)](#admins--whitelists)
-5. [[Punishments](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#punishments)](#punishments)
-6. [[Logging](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#logging)](#logging)
-7. [[Misc Settings](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#misc-settings)](#misc-settings)
-8. [[Full Config Reference](https://chatgpt.com/c/692dcfa7-c860-832b-85ea-de8915de6b65#full-config-reference)](#full-config-reference)
+1. [Config Basics](#config-basics)
+2. [Editing Settings](#editing-settings)
+3. [Thresholds](#thresholds)
+4. [Admins & Whitelists](#admins--whitelists)
+5. [Punishments](#punishments)
+6. [Logging](#logging)
+7. [Misc Settings](#misc-settings)
+8. [Full Config Reference](#full-config-reference)
 
 ---
 
