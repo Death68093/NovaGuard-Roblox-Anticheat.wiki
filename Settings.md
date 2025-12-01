@@ -1,18 +1,5 @@
 # NovaGuard Configuration Guide
 
-## Table of Contents
-
-1. [Config Basics](#config-basics)
-2. [Editing Settings](#editing-settings)
-3. [Thresholds](#thresholds)
-4. [Admins & Whitelists](#admins--whitelists)
-5. [Punishments](#punishments)
-6. [Logging](#logging)
-7. [Misc Settings](#misc-settings)
-8. [Full Config Reference](#full-config-reference)
-
----
-
 # **1. Config Basics**
 
 NovaGuard’s configuration is stored in a single Lua table called `Config`. Each entry uses one of four value types:
