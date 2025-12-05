@@ -121,8 +121,24 @@ Automatic punishment settings:
 ```lua
 Config.AutoKick = true
 ```
-
 If enabled, the player is automatically kicked upon a failed check.
+
+
+```lua
+Config.FailEvent = true
+```
+If enabled, a special server-side **bindable** event will be executed to allow you to run custom code!
+
+Use this code block wherever you want to listen for the event!
+
+```lua
+local fail = game.ReplicatedStorage.NG_Remotes.fail
+
+fail.Event:Connect(function(player, reason)
+    -- Run your Code here...
+end)
+
+```
 
 ---
 
